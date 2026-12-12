@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#155e75">
+<title>SeekhoSaathi AI — Learn with confidence</title>
+<style>
+:root{--ink:#152238;--muted:#637187;--brand:#155e75;--brand2:#0e7490;--bg:#f3f7fb;--card:#fff;--line:#e1e8f0;--good:#16845b;--bad:#b54747;--soft:#e7f4f7;--shadow:0 12px 32px rgba(21,34,56,.08)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.top{background:linear-gradient(120deg,#124e62,#0e7490);color:#fff;padding:20px max(20px,calc((100% - 1160px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:#fff;color:var(--brand);display:grid;place-items:center;font-weight:900;font-size:23px}.brand h1{font-size:21px;margin:0}.brand p{margin:0;color:#d7eef3;font-size:13px}.top-actions{display:flex;gap:9px;align-items:center}.top select,.top button{border:1px solid #ffffff66;background:#ffffff18;color:white;border-radius:10px;padding:9px 12px}.top select option{color:#152238}
+.wrap{max-width:1160px;margin:24px auto;padding:0 18px 40px}.welcome{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}.welcome h2{margin:0 0 4px;font-size:27px}.welcome p{margin:0;color:var(--muted)}.pill{display:inline-flex;background:#e1f3f6;color:#155e75;padding:6px 11px;border-radius:99px;font-size:12px;font-weight:750}
+.layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:18px}.panel,.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.panel{padding:18px;height:max-content}.panel h3,.card h3{margin:0 0 12px}.field{margin-bottom:14px}.field label{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-bottom:6px}.field select,.field input{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink)}.subject-tabs{display:flex;gap:8px;margin-bottom:14px}.subject-tabs button{flex:1;border:1px solid var(--line);background:white;border-radius:10px;padding:9px;font-weight:700;color:var(--muted)}.subject-tabs button.active{background:var(--soft);border-color:#9ccbd5;color:var(--brand)}.topic-list{display:grid;gap:8px}.topic{width:100%;text-align:left;border:1px solid var(--line);background:white;border-radius:11px;padding:10px 12px;color:var(--ink)}.topic.active{border-color:var(--brand2);background:#eef8fa}.topic small{display:block;color:var(--muted);font-size:12px}.main{display:grid;gap:18px;min-width:0}.card{padding:22px}.lesson-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}.lesson-head h2{margin:0;font-size:24px}.lesson-head p{margin:5px 0;color:var(--muted)}.btn{border:0;border-radius:11px;padding:10px 15px;background:var(--brand);color:white;font-weight:750}.btn.secondary{background:#e8f0f4;color:var(--brand)}.btn.ghost{background:white;border:1px solid var(--line);color:var(--ink)}.btn:disabled{opacity:.5;cursor:not-allowed}.concept{background:#f5fafb;border-left:4px solid var(--brand2);padding:14px 16px;border-radius:9px;margin:14px 0}.math{font-family:Georgia,serif;font-size:20px;letter-spacing:.2px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center;margin:12px 0}.steps{display:grid;gap:9px;counter-reset:step}.step{display:flex;gap:11px;align-items:flex-start}.step:before{counter-increment:step;content:counter(step);background:var(--soft);color:var(--brand);font-weight:800;border-radius:50%;width:27px;height:27px;display:grid;place-items:center;flex:none}.muted{color:var(--muted)}.quiz-q{font-weight:750;font-size:17px;margin:8px 0 12px}.answers{display:grid;gap:8px}.answer{padding:11px 13px;text-align:left;border:1px solid var(--line);border-radius:10px;background:white}.answer:hover{border-color:var(--brand2)}.answer.selected{border-color:var(--brand2);background:#eef8fa}.feedback{padding:12px;border-radius:10px;margin-top:12px}.feedback.good{background:#e9f7f0;color:#116341}.feedback.bad{background:#fff0ef;color:#923b36}.quiz-foot{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap}.progress{height:8px;background:#e8edf2;border-radius:99px;overflow:hidden}.progress>span{display:block;height:100%;background:#15956c;width:0;transition:width .25s}.chat{display:flex;flex-direction:column;gap:10px}.messages{height:300px;overflow:auto;background:#f8fafc;border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}.bubble{max-width:88%;padding:10px 12px;border-radius:13px;white-space:pre-wrap}.bubble.bot{background:white;border:1px solid var(--line);align-self:flex-start}.bubble.user{background:#dff1f5;align-self:flex-end}.chatbar{display:flex;gap:8px}.chatbar input{flex:1;min-width:0;border:1px solid var(--line);border-radius:11px;padding:12px}.status{font-size:12px;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{padding:13px;background:#f7fafc;border:1px solid var(--line);border-radius:12px}.stat strong{font-size:22px;display:block}.stat span{font-size:12px;color:var(--muted)}.footer{text-align:center;color:var(--muted);font-size:12px;margin-top:22px}.hidden{display:none!important}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.panel{order:0}.main{order:1}.wrap{margin-top:18px}.card{padding:17px}.messages{height:260px}}@media(max-width:440px){.welcome h2{font-size:23px}.stats{grid-template-columns:1fr 1fr}.chatbar{flex-wrap:wrap}.chatbar input{flex-basis:100%}}
+</style>
+
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<meta name="theme-color" content="#155e75">
+<meta name="description" content="A friendly bilingual learning companion for Classes 7–9.">
+</head>
+<body>
+<header class="top">
+ <div class="brand"><div class="logo">S</div><div><h1>SeekhoSaathi AI</h1><p>Your friendly learning companion · Version 0.3</p></div></div>
+ <div class="top-actions"><button id="installAppBtn" type="button">Install app</button><select id="language" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option></select><span class="pill" style="background:#ffffff20;color:white">Learn at your pace</span></div>
+</header>
+<div class="wrap">
+ <div class="welcome"><div><h2 id="welcomeTitle">Namaste! Ready to learn?</h2><p id="welcomeSub">Choose a topic, understand it step by step, then practise.</p></div><span class="pill" id="classPill">Class 9</span></div>
+ <div class="layout">
+  <aside class="panel">
+   <h3 id="setupTitle">Your learning space</h3>
+   <div class="field"><label id="classLabel" for="classSelect">Your class</label><select id="classSelect"><option>7</option><option>8</option><option selected>9</option></select></div>
+   <div class="subject-tabs"><button class="active" id="mathTab">Mathematics</button><button id="scienceTab">Science</button></div>
+   <h3 id="topicsTitle">Topics</h3><div class="topic-list" id="topicList"></div>
+   <hr style="border:0;border-top:1px solid var(--line);margin:17px 0">
+   <h3 id="progressTitle">Your progress</h3><div class="stats"><div class="stat"><strong id="doneCount">0</strong><span id="doneLabel">Lessons done</span></div><div class="stat"><strong id="scoreCount">0%</strong><span id="scoreLabel">Quiz accuracy</span></div><div class="stat"><strong id="streakCount">0</strong><span id="streakLabel">Practice points</span></div></div>
+   <p class="status" id="saveNote">Progress is saved on this device.</p>
+  </aside>
+  <main class="main">
+   <section class="card" id="lessonCard">
+    <div class="lesson-head"><div><span class="pill" id="subjectPill">Mathematics · Class 9</span><h2 id="lessonTitle">Polynomials</h2><p id="lessonIntro">Understand expressions made from variables and numbers.</p></div><button class="btn secondary" id="completeBtn">Mark lesson complete</button></div>
+    <div id="lessonBody"></div>
+   </section>
+   <section class="card" id="quizCard">
+    <div class="lesson-head"><div><h3 id="quizTitle">Quick practice</h3><p class="muted" id="quizSub">Try these questions. You can ask the tutor for a hint.</p></div><span class="pill" id="difficultyPill">Beginner</span></div>
+    <div class="progress"><span id="quizProgress"></span></div><div id="quizArea"></div>
+   </section>
+   <section class="card">
+    <div class="lesson-head"><div><h3 id="tutorTitle">Ask your AI tutor</h3><p class="muted" id="tutorSub">Ask in English or Hindi. The tutor follows your class and selected topic.</p></div><span class="pill" id="aiStatus">Demo mode</span></div>
+    <div class="chat"><div class="messages" id="messages" aria-live="polite"><div class="bubble bot" id="helloBubble">Hello! I am your SeekhoSaathi. What would you like me to explain?</div></div><div class="chatbar"><input id="chatInput" placeholder="Ask a question about this topic…" maxlength="1200"><button class="btn" id="sendBtn">Send</button></div><div class="status" id="chatStatus">Connect the secure backend to enable live AI tutoring. Demo explanations work without an API key.</div></div>
+   </section>
+  </main>
+ </div>
+ <div class="footer">SeekhoSaathi AI · Built for Classes 7–9 · Be curious, keep practising.</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+let lang='en', subject='math', currentTopic='polynomials', qIndex=0, score=0, answered=0, currentQuestions=[];
+const topics={
+ math:[{id:'polynomials',en:'Polynomials',hi:'बहुपद',level:'Class 9 · Algebra'},{id:'number-system',en:'Number system',hi:'संख्या पद्धति',level:'Class 9 · Number systems'},{id:'linear-equations',en:'Linear equations',hi:'रैखिक समीकरण',level:'Class 8–9 · Algebra'},{id:'fractions',en:'Fractions and decimals',hi:'भिन्न और दशमलव',level:'Class 7–8 · Arithmetic'}],
+ science:[{id:'matter',en:'Matter around us',hi:'हमारे आसपास पदार्थ',level:'Class 9 · Chemistry'},{id:'motion',en:'Motion',hi:'गति',level:'Class 9 · Physics'},{id:'cells',en:'The cell',hi:'कोशिका',level:'Class 8–9 · Biology'},{id:'force',en:'Force and pressure',hi:'बल और दाब',level:'Class 8 · Physics'}]
+};
+const lessons={
+ polynomials:{
+  en:{intro:'Understand expressions made from variables and numbers.',html:`<div class="concept"><b>What is a polynomial?</b><br>A polynomial is an algebraic expression in which the powers of the variable are whole numbers: 0, 1, 2, 3, and so on. The coefficients are numbers.</div><p>Examples:</p><div class="math">3x² + 2x + 5</div><p>This is a polynomial because the powers of x are 2, 1 and 0.</p><p><b>Not polynomials:</b> 2/x + 3 (because x has power −1), and √x + 4 (because x has power ½).</p><h3>Types by number of terms</h3><div class="steps"><div class="step"><div><b>Monomial:</b> one term, e.g. 7x.</div></div><div class="step"><div><b>Binomial:</b> two terms, e.g. x + 4.</div></div><div class="step"><div><b>Trinomial:</b> three terms, e.g. x² + 3x + 2.</div></div></div><h3>Find the degree</h3><p>The degree is the greatest power of the variable with a non-zero coefficient.</p><div class="math">5x³ + 2x² − 7x + 9 → Degree = 3</div><p><b>Remember:</b> A non-zero constant such as 8 has degree 0.</p>`},
+  hi:{intro:'चर और संख्याओं से बने व्यंजकों को समझें।',html:`<div class="concept"><b>बहुपद क्या है?</b><br>बहुपद ऐसा बीजीय व्यंजक है जिसमें चर की घातें 0, 1, 2, 3 आदि पूर्ण संख्याएँ होती हैं।</div><p>उदाहरण:</p><div class="math">3x² + 2x + 5</div><p>यह बहुपद है क्योंकि x की घातें 2, 1 और 0 हैं।</p><p><b>बहुपद नहीं:</b> 2/x + 3 (घात −1) और √x + 4 (घात ½)।</p><h3>पदों के आधार पर प्रकार</h3><div class="steps"><div class="step"><div><b>एकपद:</b> एक पद, जैसे 7x।</div></div><div class="step"><div><b>द्विपद:</b> दो पद, जैसे x + 4।</div></div><div class="step"><div><b>त्रिपद:</b> तीन पद, जैसे x² + 3x + 2।</div></div></div><h3>घात ज्ञात करना</h3><p>बहुपद में चर की सबसे बड़ी घात उसकी घात होती है।</p><div class="math">5x³ + 2x² − 7x + 9 → घात = 3</div>`}
+ },
+ 'number-system':{en:{intro:'Explore rational and irrational numbers.',html:'<div class="concept"><b>Number system</b><br>Rational numbers can be written as p/q, where p and q are integers and q ≠ 0.</div><p>Examples: 1/2, −3, 0.75. Irrational numbers cannot be written as a ratio of two integers, such as √2 and π.</p>'},hi:{intro:'परिमेय और अपरिमेय संख्याओं को समझें।',html:'<div class="concept"><b>संख्या पद्धति</b><br>परिमेय संख्या को p/q के रूप में लिख सकते हैं, जहाँ p और q पूर्णांक हैं और q ≠ 0 है।</div><p>उदाहरण: 1/2, −3, 0.75। √2 और π अपरिमेय संख्याएँ हैं।</p>'}},
+ 'linear-equations':{en:{intro:'Learn how to find an unknown value.',html:'<div class="concept"><b>Linear equation</b><br>An equation says that two expressions are equal. A linear equation in one variable has the variable to power 1.</div><div class="math">2x + 3 = 11</div><p>Step 1: Subtract 3 from both sides: 2x = 8.</p><p>Step 2: Divide both sides by 2: x = 4.</p><p>Check: 2(4) + 3 = 11 ✓</p>'},hi:{intro:'अज्ञात मान ज्ञात करना सीखें।',html:'<div class="concept"><b>रैखिक समीकरण</b><br>समीकरण बताता है कि दो व्यंजक बराबर हैं।</div><div class="math">2x + 3 = 11</div><p>चरण 1: दोनों तरफ से 3 घटाएँ: 2x = 8।</p><p>चरण 2: दोनों तरफ 2 से भाग दें: x = 4।</p><p>जाँच: 2(4) + 3 = 11 ✓</p>'}},
+ fractions:{en:{intro:'Work with parts of a whole.',html:'<div class="concept"><b>Fractions</b><br>A fraction represents part of a whole. In 3/4, 3 is the numerator and 4 is the denominator.</div><p>To add 1/4 + 2/4, keep the denominator and add numerators: 3/4.</p>'},hi:{intro:'पूर्ण वस्तु के हिस्सों के साथ काम करें।',html:'<div class="concept"><b>भिन्न</b><br>भिन्न किसी पूर्ण वस्तु के हिस्से को दिखाती है। 3/4 में 3 अंश और 4 हर है।</div><p>1/4 + 2/4 = 3/4।</p>'}},
+ matter:{en:{intro:'Discover the particles that make up matter.',html:'<div class="concept"><b>Matter</b><br>Anything that has mass and occupies space is matter.</div><p>Three common states are solid, liquid and gas. Heating can give particles more energy, helping a substance change state.</p>'},hi:{intro:'पदार्थ बनाने वाले कणों को जानें।',html:'<div class="concept"><b>पदार्थ</b><br>जिसका द्रव्यमान हो और जो स्थान घेरता हो, वह पदार्थ है।</div><p>तीन सामान्य अवस्थाएँ ठोस, द्रव और गैस हैं। गर्म करने पर कणों की ऊर्जा बढ़ सकती है।</p>'}},
+ motion:{en:{intro:'Describe how an object changes its position.',html:'<div class="concept"><b>Motion</b><br>An object is in motion when its position changes with time relative to a reference point.</div><p>Speed = distance ÷ time. If a cyclist travels 60 metres in 10 seconds, speed = 60 ÷ 10 = 6 m/s.</p>'},hi:{intro:'वस्तु की स्थिति में बदलाव को समझें।',html:'<div class="concept"><b>गति</b><br>जब किसी संदर्भ बिंदु के सापेक्ष वस्तु की स्थिति समय के साथ बदलती है, तो वह गति में होती है।</div><p>चाल = दूरी ÷ समय। 60 मीटर दूरी 10 सेकंड में तय हो, तो चाल = 6 मीटर/सेकंड।</p>'}},
+ cells:{en:{intro:'Learn about the basic unit of life.',html:'<div class="concept"><b>Cell</b><br>The cell is the basic structural and functional unit of living organisms.</div><p>Many cells have a cell membrane, cytoplasm and genetic material. Plant cells typically also have a cell wall and chloroplasts.</p>'},hi:{intro:'जीवन की मूल इकाई के बारे में जानें।',html:'<div class="concept"><b>कोशिका</b><br>कोशिका जीवों की संरचनात्मक और क्रियात्मक मूल इकाई है।</div><p>कई कोशिकाओं में कोशिका झिल्ली, कोशिकाद्रव्य और आनुवंशिक पदार्थ होता है। पादप कोशिकाओं में सामान्यतः कोशिका भित्ति और हरितलवक भी होते हैं।</p>'}},
+ force:{en:{intro:'Understand pushes, pulls and pressure.',html:'<div class="concept"><b>Force</b><br>A force is a push or pull. It can change an object’s motion or shape.</div><p>Pressure = force ÷ area. The same force on a smaller area creates greater pressure.</p>'},hi:{intro:'धक्का, खिंचाव और दाब को समझें।',html:'<div class="concept"><b>बल</b><br>बल धक्का या खिंचाव है। यह वस्तु की गति या आकार बदल सकता है।</div><p>दाब = बल ÷ क्षेत्रफल। समान बल छोटे क्षेत्रफल पर अधिक दाब बनाता है।</p>'}}
+};
+const quizzes={
+ polynomials:[
+  {q:{en:'Which expression is a polynomial?',hi:'कौन-सा व्यंजक बहुपद है?'},a:['3x² + 2x + 5','2/x + 3','√x + 4','1/x²'],correct:0,why:{en:'Correct. The powers of x are 2, 1 and 0—all non-negative whole numbers.',hi:'सही। x की घातें 2, 1 और 0 हैं—सभी गैर-ऋणात्मक पूर्ण संख्याएँ हैं।'}},
+  {q:{en:'What is the degree of 4x³ + 2x − 8?',hi:'4x³ + 2x − 8 की घात क्या है?'},a:['1','2','3','4'],correct:2,why:{en:'The greatest power of x is 3, so the degree is 3.',hi:'x की सबसे बड़ी घात 3 है, इसलिए बहुपद की घात 3 है।'}},
+  {q:{en:'Which expression is a binomial?',hi:'कौन-सा व्यंजक द्विपद है?'},a:['9x','x + 5','x² + 2x + 1','7'],correct:1,why:{en:'A binomial has exactly two terms: x and 5.',hi:'द्विपद में ठीक दो पद होते हैं: x और 5।'}}
+ ],
+ 'number-system':[{q:{en:'Which is irrational?',hi:'कौन-सी अपरिमेय है?'},a:['1/2','−3','√2','0.5'],correct:2,why:{en:'√2 cannot be written as a ratio of two integers.',hi:'√2 को दो पूर्णांकों के अनुपात में नहीं लिख सकते।'}}],
+ 'linear-equations':[{q:{en:'If 2x + 3 = 11, what is x?',hi:'यदि 2x + 3 = 11, तो x क्या है?'},a:['3','4','5','7'],correct:1,why:{en:'Subtract 3: 2x = 8. Divide by 2: x = 4.',hi:'3 घटाएँ: 2x = 8। 2 से भाग दें: x = 4।'}}],
+ fractions:[{q:{en:'What is 1/4 + 2/4?',hi:'1/4 + 2/4 कितना है?'},a:['1/2','3/4','3/8','2/4'],correct:1,why:{en:'The denominators are the same, so add 1 + 2 = 3. The answer is 3/4.',hi:'हर समान हैं, इसलिए 1 + 2 = 3। उत्तर 3/4 है।'}}],
+ matter:[{q:{en:'Which state has a fixed shape and fixed volume?',hi:'किस अवस्था का आकार और आयतन निश्चित होता है?'},a:['Solid','Liquid','Gas','All states'],correct:0,why:{en:'A solid has a fixed shape and volume.',hi:'ठोस का आकार और आयतन निश्चित होता है।'}}],
+ motion:[{q:{en:'A runner covers 100 m in 20 s. What is the speed?',hi:'एक धावक 20 सेकंड में 100 मीटर दौड़ता है। चाल क्या है?'},a:['2 m/s','5 m/s','20 m/s','80 m/s'],correct:1,why:{en:'Speed = distance ÷ time = 100 ÷ 20 = 5 m/s.',hi:'चाल = दूरी ÷ समय = 100 ÷ 20 = 5 मीटर/सेकंड।'}}],
+ cells:[{q:{en:'What is the basic unit of life?',hi:'जीवन की मूल इकाई क्या है?'},a:['Tissue','Organ','Cell','Organ system'],correct:2,why:{en:'The cell is the basic structural and functional unit of life.',hi:'कोशिका जीवन की संरचनात्मक और क्रियात्मक मूल इकाई है।'}}],
+ force:[{q:{en:'Pressure is equal to…',hi:'दाब बराबर होता है…'},a:['Area ÷ force','Force × area','Force ÷ area','Mass ÷ time'],correct:2,why:{en:'Pressure = force divided by area.',hi:'दाब = बल ÷ क्षेत्रफल।'}}]
+};
+const ui={
+ en:{welcome:'Namaste! Ready to learn?',sub:'Choose a topic, understand it step by step, then practise.',setup:'Your learning space',class:'Your class',topics:'Topics',progress:'Your progress',done:'Lessons done',accuracy:'Quiz accuracy',points:'Practice points',save:'Progress is saved on this device.',complete:'Mark lesson complete',completed:'Lesson completed ✓',quiz:'Quick practice',quizSub:'Try these questions. You can ask the tutor for a hint.',tutor:'Ask your AI tutor',tutorSub:'Ask in English or Hindi. The tutor follows your class and selected topic.',send:'Send',placeholder:'Ask a question about this topic…',correct:'Correct!',incorrect:'Not quite. Try to understand the explanation.',next:'Next question',finish:'Finish practice',hint:'Hint',restart:'Try again',demo:'Demo mode',loading:'Thinking…',offline:'Demo tutor is active. Add your API key to the server to enable live AI.'},
+ hi:{welcome:'नमस्ते! सीखने के लिए तैयार हैं?',sub:'विषय चुनें, चरण-दर-चरण समझें और अभ्यास करें।',setup:'आपका अध्ययन स्थान',class:'आपकी कक्षा',topics:'विषय',progress:'आपकी प्रगति',done:'पूरे पाठ',accuracy:'क्विज़ की शुद्धता',points:'अभ्यास अंक',save:'आपकी प्रगति इस डिवाइस पर सेव होती है।',complete:'पाठ पूरा करें',completed:'पाठ पूरा हुआ ✓',quiz:'अभ्यास करें',quizSub:'प्रश्न हल करें। संकेत के लिए ट्यूटर से पूछ सकते हैं।',tutor:'अपने AI ट्यूटर से पूछें',tutorSub:'हिंदी या अंग्रेज़ी में पूछें। ट्यूटर आपकी कक्षा और चुने विषय के अनुसार मदद करेगा।',send:'भेजें',placeholder:'इस विषय के बारे में प्रश्न पूछें…',correct:'सही जवाब!',incorrect:'पूरी तरह सही नहीं। व्याख्या समझने की कोशिश करें।',next:'अगला प्रश्न',finish:'अभ्यास समाप्त',hint:'संकेत',restart:'फिर से करें',demo:'डेमो मोड',loading:'सोच रहा हूँ…',offline:'डेमो ट्यूटर चालू है। लाइव AI के लिए सर्वर पर API key जोड़ें।'}
+};
+const defaultStats={done:[],right:0,total:0,points:0};
+function readStats(){try{const saved=JSON.parse(localStorage.getItem('ss04stats')||localStorage.getItem('ss03stats')||'null');return saved&&Array.isArray(saved.done)?{done:saved.done,right:Number(saved.right)||0,total:Number(saved.total)||0,points:Number(saved.points)||0}:defaultStats}catch{return defaultStats}}
+let stats=readStats();
+function save(){localStorage.setItem('ss04stats',JSON.stringify(stats));renderStats()}
+function savePreferences(){localStorage.setItem('ss04prefs',JSON.stringify({lang,subject,currentTopic,classLevel:$('classSelect').value}))}
+function loadPreferences(){try{const p=JSON.parse(localStorage.getItem('ss04prefs')||'null');if(!p)return;if(['en','hi'].includes(p.lang))lang=p.lang;if(['math','science'].includes(p.subject))subject=p.subject;if(['7','8','9'].includes(String(p.classLevel)))$('classSelect').value=String(p.classLevel);if(topics[subject].some(t=>t.id===p.currentTopic))currentTopic=p.currentTopic}catch{}}
+function renderStats(){$('doneCount').textContent=stats.done.length;$('scoreCount').textContent=stats.total?Math.round(stats.right/stats.total*100)+'%':'0%';$('streakCount').textContent=stats.points}
+function t(key){return ui[lang][key]}
+function selectedTopic(){return topics[subject].find(x=>x.id===currentTopic)}
+function renderTopics(){ $('topicList').innerHTML='';topics[subject].forEach(x=>{let b=document.createElement('button');b.className='topic'+(x.id===currentTopic?' active':'');b.innerHTML=`${lang==='en'?x.en:x.hi}<small>${x.level}</small>`;b.onclick=()=>{currentTopic=x.id;renderTopics();renderLesson();resetQuiz();resetChat()};$('topicList').append(b)})}
+function renderLesson(){let data=lessons[currentTopic]||lessons.polynomials;let item=data[lang]||data.en;let topic=selectedTopic();$('lessonTitle').textContent=lang==='en'?topic.en:topic.hi;$('lessonIntro').textContent=item.intro;$('lessonBody').innerHTML=item.html;$('subjectPill').textContent=(subject==='math'?(lang==='en'?'Mathematics':'गणित'):(lang==='en'?'Science':'विज्ञान'))+' · Class '+$('classSelect').value;$('completeBtn').textContent=stats.done.includes(currentTopic)?t('completed'):t('complete');$('classPill').textContent='Class '+$('classSelect').value;savePreferences()}
+function resetQuiz(){qIndex=0;score=0;answered=0;currentQuestions=quizzes[currentTopic]||quizzes.polynomials;renderQuestion()}
+function renderQuestion(){let q=currentQuestions[qIndex];$('quizProgress').style.width=(qIndex/currentQuestions.length*100)+'%';$('difficultyPill').textContent=$('classSelect').value==='7'?'Foundation':$('classSelect').value==='8'?'Developing':'Class level';if(!q){$('quizArea').innerHTML=`<p><b>${lang==='en'?'Practice complete!':'अभ्यास पूरा हुआ!'}</b> ${lang==='en'?'You got':'आपका स्कोर'} ${score}/${currentQuestions.length}.</p><button class="btn" id="againBtn">${t('restart')}</button>`;$('againBtn').onclick=resetQuiz;$('quizProgress').style.width='100%';return}
+$('quizArea').innerHTML=`<div class="quiz-q">${qIndex+1}/${currentQuestions.length}. ${q.q[lang]}</div><div class="answers">${q.a.map((a,i)=>`<button class="answer" data-i="${i}">${String.fromCharCode(65+i)}. ${a}</button>`).join('')}</div><div id="feedback"></div><div class="quiz-foot"><button class="btn secondary" id="hintBtn">${t('hint')}</button><button class="btn" id="nextBtn" disabled>${qIndex===currentQuestions.length-1?t('finish'):t('next')}</button></div>`;
+document.querySelectorAll('.answer').forEach(b=>b.onclick=()=>{if($('nextBtn').disabled===false)return;let i=Number(b.dataset.i),ok=i===q.correct;document.querySelectorAll('.answer').forEach(x=>x.disabled=true);b.classList.add('selected');if(ok)score++;answered++;stats.total++;if(ok)stats.right++;stats.points+=ok?2:0;save();$('feedback').className='feedback '+(ok?'good':'bad');$('feedback').textContent=(ok?t('correct'):t('incorrect'))+' '+q.why[lang];$('nextBtn').disabled=false});
+$('hintBtn').onclick=()=>{$('feedback').className='feedback';$('feedback').textContent=currentTopic==='polynomials'?(lang==='en'?'Check the powers of x. A polynomial cannot have a negative or fractional exponent.':'x की घात देखें। बहुपद में ऋणात्मक या भिन्न घात नहीं होती।'):(lang==='en'?'Recall the key definition in the lesson above.':'ऊपर दिए गए पाठ की मुख्य परिभाषा याद करें।')};
+$('nextBtn').onclick=()=>{qIndex++;renderQuestion()}}
+function resetChat(){ $('messages').innerHTML=`<div class="bubble bot">${lang==='en'?'Hello! I am your SeekhoSaathi. What would you like me to explain?':'नमस्ते! मैं आपका सीखो साथी हूँ। आप क्या समझना चाहते हैं?'}</div>`}
+function addBubble(text,who){let d=document.createElement('div');d.className='bubble '+who;d.textContent=text;$('messages').append(d);$('messages').scrollTop=$('messages').scrollHeight}
+async function send(){let value=$('chatInput').value.trim();if(!value)return;$('chatInput').value='';addBubble(value,'user');$('sendBtn').disabled=true;$('chatStatus').textContent=t('loading');let payload={message:value,language:lang,classLevel:$('classSelect').value,subject:subject==='math'?'Mathematics':'Science',topic:lang==='en'?selectedTopic().en:selectedTopic().hi};try{let res=await fetch('/api/tutor',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});let data=await res.json().catch(()=>({}));if(!res.ok)throw new Error(data.error||'Tutor service unavailable');addBubble(data.reply||'I could not prepare an answer. Please try again.','bot');$('aiStatus').textContent='Live AI';$('chatStatus').textContent='Connected to the SeekhoSaathi AI tutor.'}catch(e){addBubble(demoReply(value),'bot');$('aiStatus').textContent=t('demo');$('chatStatus').textContent=e.message&&e.message!=='Tutor service unavailable'?'Demo reply shown. '+e.message:t('offline')}finally{$('sendBtn').disabled=false}}
+function demoReply(msg){let m=msg.toLowerCase();if(currentTopic==='polynomials'){if(m.includes('degree')||m.includes('घात'))return lang==='en'?'The degree is the highest power of the variable with a non-zero coefficient. Example: 4x³ + 2x − 8 has degree 3.':'बहुपद की घात चर की सबसे बड़ी घात होती है। उदाहरण: 4x³ + 2x − 8 की घात 3 है।';if(m.includes('polynomial')||m.includes('बहुपद'))return lang==='en'?'A polynomial has variable powers that are non-negative whole numbers. For example, 3x² + 2x + 5 is a polynomial.':'बहुपद में चर की घातें गैर-ऋणात्मक पूर्ण संख्याएँ होती हैं। जैसे 3x² + 2x + 5।'}return lang==='en'?'Let us break it into small steps. First, tell me which part is confusing: the definition, the example, or the calculation?':'आइए इसे छोटे चरणों में समझते हैं। बताइए, परिभाषा, उदाहरण या गणना में कौन-सा भाग कठिन लग रहा है?'}
+$('language').onchange=e=>{lang=e.target.value;applyLanguage();renderTopics();renderLesson();resetQuiz();resetChat();savePreferences()};
+function applyLanguage(){let x=ui[lang];$('welcomeTitle').textContent=x.welcome;$('welcomeSub').textContent=x.sub;$('setupTitle').textContent=x.setup;$('classLabel').textContent=x.class;$('topicsTitle').textContent=x.topics;$('progressTitle').textContent=x.progress;$('doneLabel').textContent=x.done;$('scoreLabel').textContent=x.accuracy;$('streakLabel').textContent=x.points;$('saveNote').textContent=x.save;$('completeBtn').textContent=x.complete;$('quizTitle').textContent=x.quiz;$('quizSub').textContent=x.quizSub;$('tutorTitle').textContent=x.tutor;$('tutorSub').textContent=x.tutorSub;$('sendBtn').textContent=x.send;$('chatInput').placeholder=x.placeholder;$('chatStatus').textContent=x.offline;$('mathTab').textContent=lang==='en'?'Mathematics':'गणित';$('scienceTab').textContent=lang==='en'?'Science':'विज्ञान'}
+$('mathTab').onclick=()=>{subject='math';currentTopic='polynomials';$('mathTab').classList.add('active');$('scienceTab').classList.remove('active');renderTopics();renderLesson();resetQuiz();resetChat();savePreferences()};
+$('scienceTab').onclick=()=>{subject='science';currentTopic='matter';$('scienceTab').classList.add('active');$('mathTab').classList.remove('active');renderTopics();renderLesson();resetQuiz();resetChat();savePreferences()};
+$('classSelect').onchange=()=>{renderLesson();resetQuiz();$('classPill').textContent='Class '+$('classSelect').value;savePreferences()};
+$('completeBtn').onclick=()=>{if(!stats.done.includes(currentTopic))stats.done.push(currentTopic);save();$('completeBtn').textContent=t('completed')};
+$('sendBtn').onclick=send;$('chatInput').onkeydown=e=>{if(e.key==='Enter')send()};
+loadPreferences();$('language').value=lang;$('mathTab').classList.toggle('active',subject==='math');$('scienceTab').classList.toggle('active',subject==='science');applyLanguage();renderTopics();renderLesson();resetQuiz();renderStats();
+</script>
+
+<script>
+let deferredInstallPrompt = null;
+window.addEventListener('beforeinstallprompt', (event) => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  const b = document.getElementById('installAppBtn');
+  if (b) b.hidden = false;
+});
+window.addEventListener('appinstalled', () => {
+  const b = document.getElementById('installAppBtn');
+  if (b) { b.textContent = 'Installed'; b.disabled = true; }
+});
+document.addEventListener('DOMContentLoaded', () => {
+  const b = document.getElementById('installAppBtn');
+  if (b) b.addEventListener('click', async () => {
+    if (!deferredInstallPrompt) {
+      alert('To install: open this site in Chrome, tap ⋮, then choose “Install app” or “Add to Home screen”.');
+      return;
+    }
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    b.hidden = true;
+  });
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('/service-worker.js').catch(console.error);
+  }
+});
+</script>
+</body></html>
