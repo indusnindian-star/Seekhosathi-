@@ -1,0 +1,13 @@
+{
+  "name": "seekhosaathi-ai",
+  "version": "0.4.1",
+  "private": true,
+  "description": "Installable PWA educational tutor for Indian students in Classes 7-9",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
